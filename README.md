@@ -12,7 +12,7 @@
 
 ════════════════════════════════════════════════════
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=BB6BD9&center=true&vCenter=true&width=435&lines=Welcome+to+my+profile...;Godot+Developer;Linux+User;Pixel+Artist;Story+Game+Lover;DRINK+WATER+!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=BB6BD9&center=true&vCenter=true&width=435&lines=W+E+L+C+O+M+E+!" />
 
 ---
 
@@ -31,7 +31,13 @@
 
 # ◢◤ ABOUT_ME ◥◣
 <div align="center">
-  Taken! [@ChiNoAkai(https://github.com/ChiNoAkai) <3
+
+<a href="https://github.com/ChiNoAkai">
+  <img src="https://avatars.githubusercontent.com/ChiNoAkai?s=200&v=4" width="90px"/>
+</a>
+
+### ♡ taken by this emo dummy ♡
+
 </div>
 const rafa = {
 
