@@ -14,13 +14,14 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=BB6BD9&center=true&vCenter=true&width=435&lines=Welcome+to+my+profile...;Godot+Developer;Linux+User;Pixel+Artist;Story+Game+Lover;DRINK+WATER+!" />
 
-</div>
-
 ---
 
-<div align="center">
+# ✩♬ ₊˚.🎧⋆☾⋆⁺₊✧
+</div>
 
-### 🎧 Recently Played on Spotify
+<div align="left">
+
+  ### — Recently Played on Spotify
 
 ![Tocou recentemente no meu Spotify](https://spotify-recently-played-readme.vercel.app/api?user=t358c5kk9n0wbc9x2d5kcpzc5)
 
@@ -30,7 +31,7 @@
 
 # ◢◤ ABOUT_ME ◥◣
 <div align="center">
-  Taken! [@usuario](https://github.com/usuario) <3
+  Taken! [@ChiNoAkai(https://github.com/ChiNoAkai) <3
 </div>
 const rafa = {
 
